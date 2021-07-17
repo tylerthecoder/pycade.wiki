@@ -1,9 +1,15 @@
-Starting your first game is very easy, you either make a new file or folder under the `games` folder. Starting out you should just make a file. This whole engine is built on top of pygame [docs](https://www.pygame.org/docs/). 
+Starting your first game is very easy. Only prerequisite is to have python3 installed. 
 
-I've made a wrapper class called `PycadeGame` that you can extend that has simpler functions that call pygame functions under the hood. If you need to do more complicated things you might need to use pygame directly. 
+To download and get running first clone the repo
+`git clone git@github.com:tylerthecoder/pycade.git`
 
+Then go into the directory and all the python libraries
+`cd pycade && pip install -r requirements.txt`
 
 Make a new file in the `games` folder called `MyGame.py`.
+`touch games/MyGame.py`
+
+This whole engine is built on top of pygame [docs](https://www.pygame.org/docs/). I've made a wrapper class called `PycadeGame` that you can extend that has simpler functions that call pygame functions under the hood. If you need to do more complicated things you might need to use pygame directly. 
 
 A basic game is structured like this
 
@@ -22,6 +28,7 @@ class MyGame(PycadeGame):
     self.drawText("Welcome to My Game", Vector(0, 0))
 
 ```
+
 
 
 Here you are making python class called `MyGame` and and implimenting 3 important methods
