@@ -1,4 +1,4 @@
-Starting your first game is very easy, you either make a new file or folder under the `games` folder. Starting out you should just make a file. This whole engine is built on top of pygame (docs)[https://www.pygame.org/docs/]. 
+Starting your first game is very easy, you either make a new file or folder under the `games` folder. Starting out you should just make a file. This whole engine is built on top of pygame [docs](https://www.pygame.org/docs/). 
 
 I've made a wrapper class called `PycadeGame` that you can extend that has simpler functions that call pygame functions under the hood. If you need to do more complicated things you might need to use pygame directly. 
 
