@@ -62,6 +62,7 @@ Lets add some code to handle actions to the above code
 
 ```python
 from games.game import PycadeGame
+from utils.vector import Vector
 from utils.actions import Action
 
 class MyGame(PycadeGame):
@@ -74,13 +75,13 @@ class MyGame(PycadeGame):
 
   def update(self):
     if Action.LEFT in self.currentActions:
-      self.textPos = self.textPos.addX(.1)
-    if Action.RIGHT in self.currentActions:
       self.textPos = self.textPos.addX(-.1)
+    if Action.RIGHT in self.currentActions:
+      self.textPos = self.textPos.addX(.1)
     if Action.UP in self.currentActions:
-      self.textPos = self.textPos.addY(.1)
-    if Action.DOWN in self.currentActions:
       self.textPos = self.textPos.addY(-.1)
+    if Action.DOWN in self.currentActions:
+      self.textPos = self.textPos.addY(.1)
     return len(self.currentActions) > 0
 
   def draw(self):
