@@ -89,7 +89,7 @@ class MyGame(PycadeGame):
 
 ```
 
-`self.currecntActions` holds the current actions being done. By checking if an action is in the current actions set we can move the text only when the action is being done (the key is down or the joystick is forward, etc...)
+`self.currentActions` holds the current actions being done. By checking if an action is in the current actions set we can move the text only when the action is being done (the key is down or the joystick is forward, etc...)
 
 Now when you play the game you can move the text around using WASD
 
