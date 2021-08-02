@@ -19,10 +19,10 @@ This whole engine is built on top of pygame [docs](https://www.pygame.org/docs/)
 A basic game is structured like this
 
 ```python
-from games.game import PycadeGame
+from games.games import PycadeGame
 
 class MyGame(PycadeGame):
-  @staticMethod
+  @staticmethod
   def getName(self):
     return "MyGame"
 
