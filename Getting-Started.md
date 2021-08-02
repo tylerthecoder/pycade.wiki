@@ -23,7 +23,7 @@ from games.games import PycadeGame
 
 class MyGame(PycadeGame):
   @staticmethod
-  def getName(self):
+  def getName():
     return "MyGame"
 
   def start(self):
