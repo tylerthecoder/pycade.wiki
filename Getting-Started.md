@@ -20,10 +20,11 @@ A basic game is structured like this
 
 ```python
 from games.games import PycadeGame
+from utils.vector import Vector
 
-class MyGame(PycadeGame):
+class Test(PycadeGame):
   @staticmethod
-  def getName():
+  def get_name():
     return "MyGame"
 
   def start(self):
