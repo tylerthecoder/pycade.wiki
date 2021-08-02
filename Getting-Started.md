@@ -22,7 +22,7 @@ A basic game is structured like this
 from games.games import PycadeGame
 from utils.vector import Vector
 
-class Test(PycadeGame):
+class MyGame(PycadeGame):
   @staticmethod
   def get_name():
     return "MyGame"
